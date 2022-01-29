@@ -7,7 +7,7 @@ The purpose of this project is to apply the knowledge we have learned in DB I an
 * using stored procedures when appropriate
 
 Links:
-* product backlog: Todo: get link
+* product backlog: [Google Docs](https://docs.google.com/document/d/1h1RPXo4vSukW90c11LLsYh9evhaZY7M-6zKJPldG-CE/edit?usp=sharing). Todo: upload pdf
 * mockups: Todo: get link
 * ERD or EERD: Todo: get link
 
