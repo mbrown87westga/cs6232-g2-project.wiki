@@ -7,9 +7,9 @@ The purpose of this project is to apply the knowledge we have learned in DB I an
 * using stored procedures when appropriate
 
 Links:
-* product backlog: [Google Docs](https://docs.google.com/document/d/1h1RPXo4vSukW90c11LLsYh9evhaZY7M-6zKJPldG-CE/edit?usp=sharing). Todo: upload pdf
-* mockups: Todo: get link
-* ERD or EERD: Todo: get link
+* product backlog: [Google Docs](https://docs.google.com/document/d/1h1RPXo4vSukW90c11LLsYh9evhaZY7M-6zKJPldG-CE/edit?usp=sharing). Todo: upload PDF
+* mockups: [Google Docs](https://docs.google.com/document/d/1UtSO-idtwSzhPtlAqEXp1qZvC6p779ZLlECjgTeWr9E/edit?usp=sharing). Todo: upload PDF
+* ERD or EERD: [Lucid Chart] (https://lucid.app/lucidchart/6f72b054-9cbb-4d9a-9427-a7bb230a1469/edit?page=0_0#) Todo: upload PDF
 
 Scrum Master: TBD
 Product Owner: TBD
