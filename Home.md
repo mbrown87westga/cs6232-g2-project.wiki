@@ -12,4 +12,5 @@ Links:
 * ERD or EERD: [Lucid Chart](https://lucid.app/lucidchart/6f72b054-9cbb-4d9a-9427-a7bb230a1469/edit?page=0_0#), [PDF](https://drive.google.com/file/d/1oSf225fJlcitvI7gkHq6ttEBSsp9qu4q/view?usp=sharing)
 
 Scrum Master: TBD
+
 Product Owner: TBD
