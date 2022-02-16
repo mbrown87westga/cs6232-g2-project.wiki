@@ -13,6 +13,7 @@ Links:
 
 Members:
 Kelly Miller - TODO: add email address
+
 Michael Brown - mbrown87@my.westga.edu
 
 Scrum Master: TBD
