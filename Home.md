@@ -11,6 +11,10 @@ Links:
 * mockups: [Google Docs](https://docs.google.com/document/d/1UtSO-idtwSzhPtlAqEXp1qZvC6p779ZLlECjgTeWr9E/edit?usp=sharing), [PDF](https://drive.google.com/file/d/1i0ytaYxjZ6u3Whcbq8FDZEHjXuiZBPUG/view?usp=sharing)
 * ERD or EERD: [Lucid Chart](https://lucid.app/lucidchart/6f72b054-9cbb-4d9a-9427-a7bb230a1469/edit?page=0_0#), [PDF](https://drive.google.com/file/d/1oSf225fJlcitvI7gkHq6ttEBSsp9qu4q/view?usp=sharing)
 
+Members:
+Kelly Miller - TODO: add email address
+Michael Brown - mbrown87@my.westga.edu
+
 Scrum Master: TBD
 
 Product Owner: TBD
